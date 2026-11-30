@@ -14,6 +14,7 @@ command:
 openclaw plugins install clawhub:@ambush-ai/ambush-streams
 ```
 
+
 The first Ambush tool call returns a sign-in link for that message sender. Each
 sender connects their own Ambush account; tokens are not shared between chat
 users. Sign-in links are single-use bearer links, so use this flow only in
